@@ -1,1 +1,23 @@
-   <!-- Write your code here -->
+<!doctype html>
+<html>
+  <body>
+    <button id="btn">Menu</button>
+    <ul id="menu" style="display: none">
+      <li>Home</li>
+      <li>About</li>
+      <li>Contact</li>
+    </ul>
+    <script>
+      let btn = document.getElementById("btn");
+      let menu = document.getElementById("menu");
+      btn.addEventListener("click", () => {
+        if (menu.style.display == "none") {
+          menu.style.display = "block";
+        } else {
+          menu.style.display = "none";
+        }
+      });
+    </script>
+  </body>
+</html>
+
