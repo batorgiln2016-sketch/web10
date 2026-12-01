@@ -1,1 +1,9 @@
-   <!-- Write your code here -->
+<p id="likes">0</p>
+<button id="btn">Like</button>
+<script>
+    let likes = document.getElementById("likes");
+    let btn = document.getElementById("btn");
+    btn.addEventListener("click", () => {
+        likes.innerHTML++;
+    });
+</script>
