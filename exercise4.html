@@ -1,1 +1,16 @@
-  <!-- Write your code here -->
+<p id="text">Hello</p>
+<style>
+  .big {
+    font-size: 30px;
+    color: blue;
+  }
+</style>
+<script>
+  let text = document.getElementById("text");
+  text.addEventListener("mouseenter", () => {
+    text.classList.add("big");
+  });
+  text.addEventListener("mouseleave", () => {
+    text.classList.remove("big");
+  });
+</script>
